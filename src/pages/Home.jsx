@@ -60,7 +60,7 @@ export default function Home() {
                     transition={{ duration: 0.5 }}
                     className="text-3xl sm:text-4xl md:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-l from-indigo-400 via-purple-400 to-pink-400 pb-2"
                 >
-                    أهلاً بك في عالم المعرفة المفتوح
+                    أهلاً بك في المكتبة
                 </motion.h1>
                 <motion.p
                     initial={{ opacity: 0 }}
@@ -68,7 +68,7 @@ export default function Home() {
                     transition={{ delay: 0.2 }}
                     className="text-xl text-gray-300 max-w-2xl mx-auto font-medium"
                 >
-                    اكتشف، ارفع، وشارك أفضل الكتب المدرسية والمذكرات. قم باختيار المادة للبدء فوراً.
+                    اكتشف، ارفع، وشارك أفضل الكتب المدرسية والمذكرات..
                 </motion.p>
             </div>
 
